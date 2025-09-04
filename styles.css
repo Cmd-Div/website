@@ -1,0 +1,439 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 100%;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 0 20px;
+}
+
+header {
+    background-color: #222222;
+    color: white;
+    padding: 10px 0;
+    margin: 10px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+
+
+#footer a:link,
+a:visited {
+
+    color: aquamarine;
+
+}
+
+
+#footer a:hover,
+a:active {
+
+    color: #d71212;
+
+}
+
+a:link,
+a:visited {
+
+    color: grey;
+
+}
+
+a:hover,
+a:active {
+
+    color: #d71212;
+    text-decoration: underline;
+    /* background-color: aqua; */
+    border-radius: 5px;
+
+
+
+}
+
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+
+
+}
+
+nav ul li a {
+
+    text-decoration: none;
+    font-weight: bold;
+
+
+}
+
+#nav {
+
+    border-radius: 50px;
+}
+
+abbr {
+    text-decoration: none;
+}
+
+#city {
+    position: relative;
+    text-align: center;
+}
+
+#city img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+    border: 8px solid rgb(126, 110, 165);
+
+}
+
+
+
+#city-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-25%, -50%);
+    color: white;
+    font-size: 21px;
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 10px;
+    margin-left: -20em;
+    margin-right: 20em;
+    border-radius: 8px;
+}
+
+
+
+section {
+    margin-top: 20px;
+}
+
+
+aside {
+    clear: right;
+    float: right;
+    width: 30%;
+    margin-left: 20px;
+    padding: 18px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 1.5);
+    border-radius: 8px;
+
+}
+
+.ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.attractions-list {
+    margin: 10px 20px;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+#attractions-listh2 {
+
+    margin-left: 50px;
+
+}
+
+
+
+
+.attractions-list li {
+    margin: 10px 20px;
+    padding: 15px;
+    border-radius: 5px;
+
+    /*box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);*/
+}
+
+footer {
+    text-align: center;
+    margin: 20px 10px;
+    padding: 10px;
+    background-color: #222222;
+    color: white;
+
+}
+
+#footer a {
+
+    color: aqua;
+}
+
+#footer a {
+    text-decoration: none;
+    color: aqua;
+
+
+}
+
+
+
+.social-media {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    transition: transform 0.15s ease;
+    margin: 15px 10px;
+    border-radius: 0%
+}
+
+.social-mediaa {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    transition: transform 0.15s ease;
+    margin: 10px 10px;
+}
+
+#social-media img:hover {
+    transform: scale(1.2);
+
+
+
+
+}
+
+fieldset {
+    border: none;
+    padding: 2em;
+    margin: 20px;
+}
+
+legend {
+    text-align: center;
+    color: #000;
+    font-weight: bold;
+    margin: 0 5px;
+}
+
+ol {
+
+    margin: 10px 10px 10px 30px;
+}
+
+ol li {
+    margin: 10px 10px 10px 10px;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 10px 10px 10px 10px;
+}
+
+table {
+    background-color: #ffff99;
+    margin-left: 12.5%;
+    width: 75%;
+    text-align: right;
+    border-collapse: collapse;
+    box-shadow: 2px 2px 2px 2px rgb(22, 22, 22);
+
+}
+
+table,
+tr,
+td,
+th {
+    border: 1px solid #222222;
+    text-align: left;
+    padding: 8px;
+}
+
+td,
+th {
+    padding: 0.5em;
+}
+
+td {
+    width: 12.5%;
+
+}
+
+h3 {
+    text-align: center;
+    margin-bottom: 3px;
+
+}
+
+
+#beach img {
+    width: auto;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+    border: 8px solid rgb(222, 104, 8);
+    margin-top: 16px;
+
+}
+
+#neighborhoods img {
+    width: auto;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+    border: 8px solid rgb(222, 104, 8);
+    margin-top: 16px;
+}
+
+figcaption {
+    text-align: left;
+    font-size: x-small;
+    margin-bottom: 8px;
+}
+
+#square {
+    list-style: square;
+    color: whitesmoke;
+    margin-left: 20px;
+}
+
+#squarev {
+    list-style: square;
+    color: whitesmoke;
+    margin-left: 20px;
+}
+
+#squarev h3 {
+    font-size: 120%;
+
+
+}
+
+.headline {
+    text-align: left;
+    margin: 10px;
+}
+
+aside {
+    font-size: 1em;
+    font-style: italic;
+    color: wheat;
+    width: 15em;
+    float: right;
+    background-color: #222222;
+    margin: 2em;
+    padding: 2em;
+}
+
+aside a {
+    text-decoration: none;
+}
+
+#goldstar p:first-of-type:first-letter {
+    float: left;
+    font-size: 60px;
+    line-height: 1;
+    font-weight: bolder;
+    margin-right: 6px;
+    color: #222222;
+}
+
+#about {
+    background-image: url("images/me-auckland1.jpg");
+    background-size: cover;
+}
+
+#photocaption {
+    font-size: small;
+}
+
+
+/* article {
+    width: 900px;
+    margin: auto;
+} */
+
+#me {
+    width: 300px;
+    float: left;
+    margin: 10px;
+    border-radius: 5px;
+
+}
+
+#aboutme {
+    text-align: justify;
+    font-size: 20px;
+
+}
+
+.square {
+    margin-top: 50px;
+    margin-left: 30%;
+    margin-bottom: 10px;
+    padding: 50px;
+    width: 50%;
+    background-color: rgba(197, 195, 195, 0.61);
+    border-radius: 15px;
+}
+
+aside {
+    font-size: 1em;
+    font-style: italic;
+    color: wheat;
+    width: 15em;
+    float: right;
+    background-color: #222222;
+    margin: 2em;
+    padding: 1em;
+}
+
+/* Media Screen for Mobile*/
+@media screen and (max-width: 960px) {
+
+    .square {
+        margin-top: 50px;
+        margin: 2% 0;
+        padding: 50px;
+        width: 100%;
+        background-color: rgba(197, 195, 195, 0.61);
+        border-radius: 15px;
+    }
+
+    #beach img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 4px;
+        border: 8px solid rgb(222, 104, 8);
+        margin-top: 1%;
+
+    }
+
+    #neighborhoods img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 4px;
+        border: 8px solid rgb(222, 104, 8);
+        margin-top: 1%;
+    }
+
+    figcaption {
+        text-align: center;
+        font-size: x-small;
+        margin-bottom: 4px;
+    }
+}

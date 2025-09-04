@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>
+        Travel
+    </title>
+</head>
+
+<body>
+    <section class="showcase">
+        <header>
+            <h1 class="logo">Travel</h1>
+            <div class="toggle"></div>
+        </header>
+
+        <video src="images/1.mp4" muted loop autoplay></video>
+        <div class="overlay"></div>
+        <div class="text">
+            <h2>Never Stop</h2>
+            <h3>Exploring The World</h3>
+            <p>Traveling opens up a world of experiences, allowing us to explore new cultures, savor diverse cuisines,
+                and create unforgettable memories along the way.</p>
+            <a href="visit.html">Explore</a>
+        </div>
+        <ul class="social">
+            <li><a href="#"><img class="social" src="images/pinterest.png" alt="" width="107px"></a></li>
+            <li><a href="#"><img class="social" src="images/facebook.png" alt="" width="100px"></a></li>
+            <li><a href="#"><img class="social" src="images/ins.png" alt="" width="100px"></a></li>
+        </ul>
+
+    </section>
+    <div class="menu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="indexx.html">AuckLand-NZ</a></li>
+            <li><a href="attractions.html">Attractions</a></li>
+            <li><a href="visit.html">Visit</a></li>
+            <!-- <li><a href="#">News</a></li> -->
+            <li><a href="about-developer.html">About</a></li>
+            <!-- <li><a href="#">News</a></li> -->
+        </ul>
+    </div>
+    <script>
+        const menuToggle = document.querySelector('.toggle')
+        const showcase = document.querySelector('.showcase')
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active')
+            showcase.classList.toggle('active')
+
+        })
+    </script>
+
+</body>
+
+</html>
